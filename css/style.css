@@ -1,0 +1,209 @@
+/* --- Gaya Dasar & Layout --- */
+
+.banner {
+  background: url("https://static1.makeuseofimages.com/wordpress/wp-content/uploads/2018/11/dark-wallpapers.jpg")
+    no-repeat center center;
+  background-size: cover;
+  padding-top: 20%;
+  padding-bottom: 20%;
+  color: white;
+}
+
+.card {
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+  border: 1px solid #e0e0e0;
+  text-align: center;
+  background-color: #fff;
+  color: #212529;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2) !important;
+}
+
+.banner .btn-danger {
+  padding: 10px 25px;
+  font-size: 1.1rem;
+  border-radius: 50px;
+  margin-top: 20px;
+  transition: background-color 0.3s ease;
+}
+
+.banner .btn-danger:hover {
+  background-color: #c82333;
+}
+
+.btn-mulai {
+  width: 80%;
+  border-radius: 5px;
+  margin: 10px auto;
+}
+
+.container-fluid.pt-5.pb-5 {
+  padding-top: 90px !important;
+}
+
+/* --- TOGGLE SWITCH --- */
+
+.dark-mode-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  margin-left: 10px;
+}
+
+.form-check.form-switch {
+  margin: 0;
+}
+
+.form-check-input {
+  width: 44px !important;
+  height: 20px !important;
+  background-color: #6c757d !important;
+  border: none !important;
+  cursor: pointer;
+  background-image: none !important;
+}
+
+.form-check-input:checked {
+  background-color: #007bff !important;
+}
+
+.form-check-input:focus {
+  box-shadow: none !important;
+}
+
+.dark-mode-toggle .fa-sun {
+  color: #ffc107;
+  font-size: 0.8rem;
+}
+
+.dark-mode-toggle .fa-moon {
+  color: #adb5bd;
+  font-size: 0.8rem;
+}
+
+/* --- Dark Mode --- */
+
+body.dark-mode {
+  background-color: #1a1a2e;
+  color: #e0e0e0;
+}
+
+body.dark-mode #navbar {
+  background-color: #2a2a3a !important;
+  border-bottom: 1px solid #3e4451;
+}
+
+body.dark-mode .navbar-brand,
+body.dark-mode .nav-link {
+  color: #ffffff !important;
+}
+
+body.dark-mode .container-fluid.pt-5.pb-5 {
+  background-color: #1a1a2e;
+}
+
+body.dark-mode h2,
+body.dark-mode h3 {
+  color: #f0f0f0;
+}
+
+body.dark-mode p {
+  color: #c0c0c0;
+}
+
+body.dark-mode .card {
+  background-color: #2a2a3a;
+  color: #e0e0e0;
+  border: 1px solid #3e4451;
+}
+
+body.dark-mode .card .text-muted {
+  color: #b0b0b0 !important;
+}
+
+body.dark-mode .form-control {
+  background-color: #3e4451;
+  color: #e0e0e0;
+  border-color: #555;
+}
+
+body.dark-mode .form-control::placeholder {
+  color: #a0a0a0;
+}
+
+body.dark-mode .btn-outline-success {
+  border-color: #6c757d;
+  color: #e0e0e0;
+}
+
+body.dark-mode .btn-outline-success:hover {
+  background-color: #6c757d;
+  color: #fff;
+}
+
+body.dark-mode .form-check-input {
+  background-color: #4a4f5e !important;
+}
+
+body.dark-mode .form-check-input:checked {
+  background-color: #6c5ce7 !important;
+}
+
+body.dark-mode .btn-primary {
+  background-color: #6c5ce7;
+  border-color: #6c5ce7;
+}
+
+body.dark-mode .btn-primary:hover {
+  background-color: #4b3e94;
+  border-color: #4b3e94;
+}
+
+body.dark-mode .dark-mode-toggle .fa-moon {
+  color: #e0e0e0;
+}
+
+body.dark-mode .dark-mode-toggle {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+/* --- Responsive --- */
+
+@media (max-width: 991px) {
+  .d-flex.align-items-center {
+    flex-direction: column;
+    width: 100%;
+    gap: 10px;
+  }
+
+  .form-control {
+    width: 100% !important;
+  }
+
+  .btn-outline-success {
+    width: 100%;
+  }
+
+  .dark-mode-toggle {
+    margin: 10px 0 0 0;
+    justify-content: center;
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .banner {
+    padding-top: 30%;
+    padding-bottom: 30%;
+  }
+
+  .container-fluid.pt-5.pb-5 {
+    padding-top: 100px !important;
+  }
+}
