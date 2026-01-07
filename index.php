@@ -41,7 +41,7 @@
               <a class="nav-link active" href="#website">Website Tips</a>
             </li>
           </ul>
-          <div class="d-flex align-items-center">
+          <div class="d-flex align-items-center ms-3">
             <input
               class="form-control me-2"
               type="search"
@@ -67,7 +67,6 @@
       </div>
     </nav>
 
-    <!-- Konten lainnya tetap sama -->
     <div class="container-fluid banner" id="home">
       <div class="container text-center">
         <h2 class="display-6">Selamat Datang Di Website Kami</h2>
@@ -89,7 +88,7 @@
         </p>
 
         <div class="row pt-4">
-          <!-- Kartu-kartu tetap sama -->
+          
           <div class="col-md-4 mb-4">
             <div class="card p-3 shadow-sm border-0 h-100 d-flex flex-column">
               <i class="fas fa-database fa-3x text-danger mb-3"></i>
@@ -97,7 +96,7 @@
               <p class="text-muted">
                 Eksploitasi celah pada interaksi database.
               </p>
-              <a href="#sql-injection" class="mt-auto">
+              <a href="materi.php?kategori=sql-injection" class="mt-auto">
                 <button type="button" class="btn btn-primary btn-sm btn-mulai">
                   Mulai Belajar
                 </button>
@@ -112,7 +111,7 @@
               <p class="text-muted">
                 Serangan injeksi kode berbahaya ke sisi klien.
               </p>
-              <a href="#xss" class="mt-auto">
+              <a href="materi.php?kategori=xss" class="mt-auto">
                 <button type="button" class="btn btn-primary btn-sm btn-mulai">
                   Mulai Belajar
                 </button>
@@ -127,7 +126,7 @@
               <p class="text-muted">
                 Membanjiri server dengan lalu lintas palsu.
               </p>
-              <a href="#ddos" class="mt-auto">
+              <a href="materi.php?kategori=ddos" class="mt-auto">
                 <button type="button" class="btn btn-primary btn-sm btn-mulai">
                   Mulai Belajar
                 </button>
@@ -140,7 +139,7 @@
               <i class="fas fa-user-shield fa-3x text-info mb-3"></i>
               <h3 class="mt-3">IDOR</h3>
               <p class="text-muted">Kerentanan kontrol akses pada aplikasi.</p>
-              <a href="#idor" class="mt-auto">
+              <a href="materi.php?kategori=idor" class="mt-auto">
                 <button type="button" class="btn btn-primary btn-sm btn-mulai">
                   Mulai Belajar
                 </button>
@@ -153,7 +152,7 @@
               <i class="fas fa-envelope fa-3x text-success mb-3"></i>
               <h3 class="mt-3">Phishing</h3>
               <p class="text-muted">Penipuan untuk mencuri data sensitif.</p>
-              <a href="#phishing" class="mt-auto">
+              <a href="materi.php?kategori=phishing" class="mt-auto">
                 <button type="button" class="btn btn-primary btn-sm btn-mulai">
                   Mulai Belajar
                 </button>
@@ -166,13 +165,14 @@
               <i class="fas fa-lock fa-3x text-danger mb-3"></i>
               <h3 class="mt-3">Ransomware</h3>
               <p class="text-muted">Enkripsi data dan meminta tebusan.</p>
-              <a href="#ransomware" class="mt-auto">
+              <a href="materi.php?kategori=ransomware" class="mt-auto">
                 <button type="button" class="btn btn-primary btn-sm btn-mulai">
                   Mulai Belajar
                 </button>
               </a>
             </div>
           </div>
+
         </div>
       </div>
     </div>
